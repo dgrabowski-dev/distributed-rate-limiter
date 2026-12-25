@@ -15,8 +15,8 @@ jobs:
       matrix:
         server: [garnet, redis]      # Garnet in process, and Redis 7.4 through Testcontainers
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
         with:
           global-json-file: global.json
       - run: dotnet restore
@@ -32,7 +32,7 @@ jobs:
     needs: build-and-test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker compose up --build --detach --wait
       - name: Wait for the gateway
         run: |
@@ -40,7 +40,7 @@ jobs:
           docker compose logs; exit 1
       - uses: grafana/setup-k6-action@v1
       - run: k6 run --summary-export k6-summary.json load/k6-rate-limit.js
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: k6-summary
