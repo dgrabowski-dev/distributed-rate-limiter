@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="StackExchange.Redis" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="gcra.lua" LogicalName="RateLimiting.Redis.gcra.lua" />
+    <InternalsVisibleTo Include="RateLimiting.Redis.Tests" />
+    <InternalsVisibleTo Include="RateLimiting.Benchmark" />
+  </ItemGroup>
+</Project>

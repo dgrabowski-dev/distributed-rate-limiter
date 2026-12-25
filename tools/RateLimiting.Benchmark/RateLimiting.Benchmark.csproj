@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RateLimiting.Redis\RateLimiting.Redis.csproj" />
+    <PackageReference Include="Microsoft.Garnet" />
+  </ItemGroup>
+</Project>

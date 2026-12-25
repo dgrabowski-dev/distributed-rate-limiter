@@ -1,0 +1,27 @@
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+artifacts/
+*.nupkg
+*.snupkg
+
+# Shared baseline: local secrets, IDE and test output
+*.suo
+.idea/
+.vscode/
+*.log
+coverage/
+*.trx
+.DS_Store
+Thumbs.db
+.env
+.env.local
+secrets.json
+*.local.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>RateLimiting.Sample</RootNamespace>
+    <AssemblyName>RateLimiting.Sample</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\RateLimiting.Redis\RateLimiting.Redis.csproj" />
+  </ItemGroup>
+</Project>
