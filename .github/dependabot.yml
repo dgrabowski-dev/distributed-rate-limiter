@@ -27,6 +27,9 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "System.*"
         update-types: ["version-update:semver-major"]
+      # Test-only server. 2.x needs .NET 11's System.Text.Json and brings Microsoft.Bcl.Cryptography with GHSA-jhxf-6qff-p2jg.
+      - dependency-name: "Microsoft.Garnet"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
